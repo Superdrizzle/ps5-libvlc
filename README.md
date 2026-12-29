@@ -635,3 +635,11 @@ Copyright © 2026 BlackBearReloaded. Licensed under GPL-3.0-or-later; see [LICEN
 
 This project was developed with AI assistance from OpenAI and/or Anthropic tools.
 <!-- bbr-footer:end -->
+
+---
+
+## ☕ Support
+
+If this project helped you, support future releases: **[buymeacoffee.com/Superdrizzle](https://buymeacoffee.com/Superdrizzle)**
+
+<p align="center"><a href="https://buymeacoffee.com/Superdrizzle"><img src="docs/bmc-qr.svg" alt="Buy Me a Coffee QR code" width="180"></a></p>
